@@ -1,188 +1,200 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>🗺️ DevAid Roadmap</span></h1><p><span>Welcome to the DevAid roadmap!</span></p><p><span>This page outlines the project's development direction, upcoming improvements, and long-term goals.</span></p><p><span>Our mission is to build a powerful, free, open-source, local-first toolkit that makes everyday development easier.</span></p><blockquote><p><span>Roadmap items are proposals and priorities, not guaranteed release commitments. Priorities may change based on feedback, feasibility, and available development time.</span></p></blockquote><h2><span>1. Current Release — v0.2.0</span></h2><p><strong><span>Status: Released</span></strong></p><p><span>DevAid v0.2.0 introduced significant CLI improvements and project-management functionality.</span></p><h3><span>Delivered</span></h3><ul><li><span><input></span><div><p><span>Interactive welcome menu.</span></p></div></li><li><span><input></span><div><p><span>GitHub update checking.</span></p></div></li><li><span><input></span><div><p><span>Project backup creation.</span></p></div></li><li><span><input></span><div><p><span>Backup integrity verification.</span></p></div></li><li><span><input></span><div><p><span>Project restoration.</span></p></div></li><li><span><input></span><div><p><span>Project snapshots.</span></p></div></li><li><span><input></span><div><p><span>Snapshot comparison.</span></p></div></li><li><span><input></span><div><p><span>Expanded diagnostic commands.</span></p></div></li><li><span><input></span><div><p><span>Improved documentation.</span></p></div></li><li><span><input></span><div><p><span>Automated test coverage.</span></p></div></li></ul><h2><span>2. Immediate Priorities</span></h2><p><strong><span>Target: Next development cycle</span></strong></p><p><span>These priorities focus on reliability and improving existing features.</span></p><ul><li><span><input></span><div><p><span>Reject duplicate ZIP entries during backup verification.</span></p></div></li><li><span><input></span><div><p><span>Add end-to-end CLI tests for backup, restore, and snapshots.</span></p></div></li><li><span><input></span><div><p><span>Improve update-check network error handling.</span></p></div></li><li><span><input></span><div><p><span>Automate publishing release binaries to GitHub Releases.</span></p></div></li><li><span><input></span><div><p><span>Document standalone binary installation across supported platforms.</span></p></div></li></ul><p><span>These items are tracked in GitHub Issues.</span></p><h2><span>3. Developer Experience</span></h2><p><strong><span>Goal: Make DevAid easier to use.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>More informative diagnostic output.</span></p></div></li><li><span><input></span><div><p><span>Better command help and examples.</span></p></div></li><li><span><input></span><div><p><span>Improved interactive dashboard.</span></p></div></li><li><span><input></span><div><p><span>Consistent terminal reporting.</span></p></div></li><li><span><input></span><div><p><span>Better error messages.</span></p></div></li><li><span><input></span><div><p><span>More configurable diagnostic checks.</span></p></div></li></ul><h2><span>4. Diagnostics and Analysis</span></h2><p><strong><span>Goal: Make project analysis more useful and comprehensive.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>Expand language and framework detection.</span></p></div></li><li><span><input></span><div><p><span>Improve dependency analysis.</span></p></div></li><li><span><input></span><div><p><span>Add more project-health checks.</span></p></div></li><li><span><input></span><div><p><span>Improve security diagnostics.</span></p></div></li><li><span><input></span><div><p><span>Expand accessibility checks.</span></p></div></li><li><span><input></span><div><p><span>Improve performance-hygiene analysis.</span></p></div></li><li><span><input></span><div><p><span>Add structured diagnostic exports.</span></p></div></li></ul><h2><span>5. Workflow and Automation</span></h2><p><strong><span>Goal: Reduce repetitive developer tasks.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>Smarter project workflow checks.</span></p></div></li><li><span><input></span><div><p><span>More CI/CD diagnostics.</span></p></div></li><li><span><input></span><div><p><span>Improved Git workflow insights.</span></p></div></li><li><span><input></span><div><p><span>Better release-readiness checks.</span></p></div></li><li><span><input></span><div><p><span>More useful project reports.</span></p></div></li></ul><h2><span>6. Plugin Ecosystem</span></h2><p><strong><span>Goal: Make DevAid extensible.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>Clear plugin development documentation.</span></p></div></li><li><span><input></span><div><p><span>Standardized plugin interfaces.</span></p></div></li><li><span><input></span><div><p><span>Plugin compatibility checks.</span></p></div></li><li><span><input></span><div><p><span>Better plugin error reporting.</span></p></div></li><li><span><input></span><div><p><span>Improved plugin discovery.</span></p></div></li></ul><p><span>Security and explicit user consent will remain important plugin-design principles.</span></p><h2><span>7. Cross-Platform Improvements</span></h2><p><strong><span>Goal: Deliver a consistent experience across operating systems.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>Expand Windows testing.</span></p></div></li><li><span><input></span><div><p><span>Expand Linux testing.</span></p></div></li><li><span><input></span><div><p><span>Expand macOS testing.</span></p></div></li><li><span><input></span><div><p><span>Improve standalone binary packaging.</span></p></div></li><li><span><input></span><div><p><span>Improve installation documentation.</span></p></div></li><li><span><input></span><div><p><span>Test more Python versions.</span></p></div></li></ul><h2><span>8. Community and Documentation</span></h2><p><strong><span>Goal: Make contributing easier.</span></strong></p><p><span>Potential improvements:</span></p><ul><li><span><input></span><div><p><span>More practical tutorials.</span></p></div></li><li><span><input></span><div><p><span>Additional command examples.</span></p></div></li><li><span><input></span><div><p><span>Contributor documentation.</span></p></div></li><li><span><input></span><div><p><span>More integration tests.</span></p></div></li><li><span><input></span><div><p><span>Community feature discussions.</span></p></div></li><li><span><input></span><div><p><span>Improved issue templates.</span></p></div></li></ul><h2><span>9. Long-Term Vision</span></h2><p><span>DevAid aims to become a comprehensive local-first developer toolkit.</span></p><p><span>Long-term areas of exploration include:</span></p><ul><li><p><span>Advanced project intelligence.</span></p></li><li><p><span>More powerful diagnostics.</span></p></li><li><p><span>Improved workflow automation.</span></p></li><li><p><span>Expanded plugin capabilities.</span></p></li><li><p><span>Better project visualization.</span></p></li><li><p><span>Richer reporting.</span></p></li><li><p><span>More development-environment insights.</span></p></li></ul><p><span>These ideas are exploratory and are not promises of specific releases.</span></p><h2><span>10. How to Contribute to the Roadmap</span></h2><p><span>Have an idea?</span></p><ol start="1"><li><p><span>Check existing GitHub issues.</span></p></li><li><p><span>Open a discussion in the Ideas category.</span></p></li><li><p><span>Explain the problem your suggestion solves.</span></p></li><li><p><span>Describe the expected benefit.</span></p></li><li><p><span>Share implementation ideas if possible.</span></p></li></ol><p><span>Useful links:</span></p><ul><li><p><a href="https://github.com/11kzpk-1906/DevAid/issues"><span>GitHub Issues</span></a></p></li><li><p><a href="https://github.com/11kzpk-1906/DevAid/discussions"><span>GitHub Discussions</span></a></p></li><li><p><a href="https://chatgpt.com/c/Development-Guide"><span>Contributing Guide</span></a></p></li></ul><h2><span>11. Roadmap Philosophy</span></h2><p><span>DevAid prioritizes:</span></p>
-Priority | Principle
+<!--StartFragment--><h1><span>🚀 DevAid — Project Roadmap</span></h1><blockquote><p><strong><span>Build better. Debug smarter. Ship confidently.</span></strong></p></blockquote><p><span>This roadmap outlines the direction of DevAid: a powerful, privacy-focused, local-first developer toolkit that makes software development easier, safer, and more organized.</span></p><p><strong><span>Current version:</span></strong><span> v0.3.0</span><br><strong><span>License:</span></strong><span> MIT</span><br><strong><span>Development approach:</span></strong><span> Open source · Local-first · Free core features</span></p><div><hr></div><h2><span>🎯 Project Vision</span></h2><p><span>Our goal is to make DevAid a comprehensive developer toolkit that combines project diagnostics, security analysis, development utilities, and workflow automation in one place.</span></p><p><span>DevAid will prioritize:</span></p><ul><li><p><span>Privacy and local-first processing.</span></p></li><li><p><span>No mandatory paid APIs or subscriptions.</span></p></li><li><p><span>Cross-platform compatibility.</span></p></li><li><p><span>Reliable diagnostics and actionable reports.</span></p></li><li><p><span>Simple experiences for beginners and experienced developers.</span></p></li><li><p><span>Community-driven development.</span></p></li></ul><div><hr></div><h2><span>✅ Completed</span></h2><h3><span>v0.1.0 — Foundation</span></h3><ul><li><p><span>Initial Python CLI.</span></p></li><li><p><span>17-section Doctor diagnostics.</span></p></li><li><p><span>Project health analysis.</span></p></li><li><p><span>Dependency and configuration checks.</span></p></li><li><p><span>Security and documentation checks.</span></p></li><li><p><span>Interactive CLI dashboard.</span></p></li><li><p><span>Browser-based developer utilities.</span></p></li><li><p><span>Initial GitHub Actions automation.</span></p></li></ul><h3><span>v0.2.0 — Productivity</span></h3><ul><li><p><span>Project snapshots and comparisons.</span></p></li><li><p><span>ZIP backup creation and verification.</span></p></li><li><p><span>Safe backup restoration.</span></p></li><li><p><span>Update checker.</span></p></li><li><p><span>Guided first-run welcome menu.</span></p></li><li><p><span>Improved CLI testing.</span></p></li></ul><h3><span>v0.3.0 — Security &amp; Reliability</span></h3><ul><li><p><span>Static source-code security checks.</span></p></li><li><p><span>Security posture scoring.</span></p></li><li><p><span>Sensitive Git-tracked file detection.</span></p></li><li><p><span>Dependabot configuration.</span></p></li><li><p><span>Cross-platform CLI testing.</span></p></li><li><p><span>Automated release packaging.</span></p></li><li><p><span>SHA-256 checksum generation and verification.</span></p></li><li><p><span>Installation and platform documentation.</span></p></li></ul><div><hr></div><h2><span>🛠️ In Progress / Next Priorities</span></h2><h3><span>Phase 1 — Quality &amp; Reliability</span></h3><p><strong><span>Priority: Critical</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Achieve consistently successful CI across Windows, Linux, and macOS.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve diagnostic accuracy.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Expand automated test coverage.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve error messages and troubleshooting.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Audit CLI commands and documentation.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve release workflow reliability.</span></p></div></li></ul><h3><span>Phase 2 — Advanced Diagnostics</span></h3><p><strong><span>Priority: High</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>More comprehensive dependency analysis.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improved configuration validation.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Better framework and language detection.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Enhanced project health reports.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>More actionable security recommendations.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improved diagnostic customization.</span></p></div></li></ul><h3><span>Phase 3 — Developer Productivity</span></h3><p><strong><span>Priority: High</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Advanced project comparison.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>More backup and restore controls.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improved Git workflow analysis.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Exportable diagnostic reports.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Enhanced project templates.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Workflow automation utilities.</span></p></div></li></ul><h3><span>Phase 4 — Web Platform Expansion</span></h3><p><strong><span>Priority: Medium</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve the browser-based developer toolkit.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Add more JSON, YAML, and configuration utilities.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve the API inspection experience.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Expand README and GitHub workflow analysis.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve mobile responsiveness.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Enhance accessibility and usability.</span></p></div></li></ul><h3><span>Phase 5 — Extensibility &amp; Ecosystem</span></h3><p><strong><span>Priority: Medium</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Expand the analyzer plugin architecture.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve third-party analyzer integration.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Create developer documentation for plugins.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Add reusable diagnostic integrations.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve contributor tooling.</span></p></div></li></ul><h3><span>Phase 6 — Long-Term Vision</span></h3><p><strong><span>Priority: Future</span></strong></p><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Advanced project intelligence.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>More comprehensive security analysis.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Custom diagnostic rule engine.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Extensible automation system.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Unified CLI and web experience.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Additional platform support.</span></p></div></li></ul><div><hr></div><h2><span>🔐 Non-Negotiable Principles</span></h2><p><span>Every major feature should follow these principles:</span></p>
+Principle | Requirement
 -- | --
-1 | Reliability
-2 | Privacy
-3 | Safety
-4 | Developer experience
-5 | Extensibility
-6 | Cross-platform support
-7 | Community feedback
+Privacy | Local project data stays local by default.
+Cost | Core functionality remains free.
+Security | Avoid executing untrusted project code during diagnostics.
+Reliability | Features must have automated tests.
+Compatibility | Support Windows, Linux, and macOS where practical.
+Transparency | Clearly communicate limitations and risks.
+Accessibility | Keep the toolkit approachable for developers of different skill levels.
 
-<p><span>We prefer meaningful improvements over unnecessary complexity.</span></p><div><hr></div><p><strong><span>DevAid — Building better developer tools, one release at a time.</span></strong></p></body></html><!--EndFragment-->
+<p><em><span>Version targets are planning milestones, not guaranteed release dates.</span></em></p><div><hr></div><h2><span>🤝 Community Contributions</span></h2><p><span>Contributions are welcome!</span></p><p><span>You can help by:</span></p><ul><li><p><span>Reporting bugs.</span></p></li><li><p><span>Suggesting features.</span></p></li><li><p><span>Improving documentation.</span></p></li><li><p><span>Adding tests.</span></p></li><li><p><span>Developing analyzers.</span></p></li><li><p><span>Improving cross-platform compatibility.</span></p></li></ul><p><span>Before contributing, review the project's contribution guidelines.</span></p><p><strong><span>Useful links:</span></strong></p><ul><li><p><a href="https://github.com/11kzpk-1906/DevAid"><span>Repository</span></a></p></li><li><p><a href="https://github.com/11kzpk-1906/DevAid/issues"><span>Issues</span></a></p></li><li><p><a href="https://github.com/11kzpk-1906/DevAid/discussions"><span>Discussions</span></a></p></li><li><p><a href="https://github.com/11kzpk-1906/DevAid/releases"><span>Releases</span></a></p></li><li><p><a href="https://github.com/11kzpk-1906/DevAid/blob/main/CONTRIBUTING.md"><span>Contributing Guide</span></a></p></li></ul><div><hr></div><h2><span>🌟 Our Goal</span></h2><p><span>DevAid is not intended to be just another collection of developer scripts.</span></p><p><span>We want to build a reliable, extensible, privacy-first development companion that developers can depend on every day.</span></p><p><strong><span>Built for developers. Improved by the community.</span></strong></p><!--EndFragment-->
 </body>
-</html># 🗺️ DevAid Roadmap
+</html># 🚀 DevAid — Project Roadmap
 
-Welcome to the DevAid roadmap!
+> **Build better. Debug smarter. Ship confidently.**
 
-This page outlines the project's development direction, upcoming improvements, and long-term goals.
+This roadmap outlines the direction of DevAid: a powerful, privacy-focused, local-first developer toolkit that makes software development easier, safer, and more organized.
 
-Our mission is to build a powerful, free, open-source, local-first toolkit that makes everyday development easier.
-
-> Roadmap items are proposals and priorities, not guaranteed release commitments. Priorities may change based on feedback, feasibility, and available development time.
-
-## 1. Current Release — v0.2.0
-
-**Status: Released**
-
-DevAid v0.2.0 introduced significant CLI improvements and project-management functionality.
-
-### Delivered
-
-- [x] Interactive welcome menu.
-- [x] GitHub update checking.
-- [x] Project backup creation.
-- [x] Backup integrity verification.
-- [x] Project restoration.
-- [x] Project snapshots.
-- [x] Snapshot comparison.
-- [x] Expanded diagnostic commands.
-- [x] Improved documentation.
-- [x] Automated test coverage.
-
-## 2. Immediate Priorities
-
-**Target: Next development cycle**
-
-These priorities focus on reliability and improving existing features.
-
-- [ ] Reject duplicate ZIP entries during backup verification.
-- [ ] Add end-to-end CLI tests for backup, restore, and snapshots.
-- [ ] Improve update-check network error handling.
-- [ ] Automate publishing release binaries to GitHub Releases.
-- [ ] Document standalone binary installation across supported platforms.
-
-These items are tracked in GitHub Issues.
-
-## 3. Developer Experience
-
-**Goal: Make DevAid easier to use.**
-
-Potential improvements:
-
-- [ ] More informative diagnostic output.
-- [ ] Better command help and examples.
-- [ ] Improved interactive dashboard.
-- [ ] Consistent terminal reporting.
-- [ ] Better error messages.
-- [ ] More configurable diagnostic checks.
-
-## 4. Diagnostics and Analysis
-
-**Goal: Make project analysis more useful and comprehensive.**
-
-Potential improvements:
-
-- [ ] Expand language and framework detection.
-- [ ] Improve dependency analysis.
-- [ ] Add more project-health checks.
-- [ ] Improve security diagnostics.
-- [ ] Expand accessibility checks.
-- [ ] Improve performance-hygiene analysis.
-- [ ] Add structured diagnostic exports.
-
-## 5. Workflow and Automation
-
-**Goal: Reduce repetitive developer tasks.**
-
-Potential improvements:
-
-- [ ] Smarter project workflow checks.
-- [ ] More CI/CD diagnostics.
-- [ ] Improved Git workflow insights.
-- [ ] Better release-readiness checks.
-- [ ] More useful project reports.
-
-## 6. Plugin Ecosystem
-
-**Goal: Make DevAid extensible.**
-
-Potential improvements:
-
-- [ ] Clear plugin development documentation.
-- [ ] Standardized plugin interfaces.
-- [ ] Plugin compatibility checks.
-- [ ] Better plugin error reporting.
-- [ ] Improved plugin discovery.
-
-Security and explicit user consent will remain important plugin-design principles.
-
-## 7. Cross-Platform Improvements
-
-**Goal: Deliver a consistent experience across operating systems.**
-
-Potential improvements:
-
-- [ ] Expand Windows testing.
-- [ ] Expand Linux testing.
-- [ ] Expand macOS testing.
-- [ ] Improve standalone binary packaging.
-- [ ] Improve installation documentation.
-- [ ] Test more Python versions.
-
-## 8. Community and Documentation
-
-**Goal: Make contributing easier.**
-
-Potential improvements:
-
-- [ ] More practical tutorials.
-- [ ] Additional command examples.
-- [ ] Contributor documentation.
-- [ ] More integration tests.
-- [ ] Community feature discussions.
-- [ ] Improved issue templates.
-
-## 9. Long-Term Vision
-
-DevAid aims to become a comprehensive local-first developer toolkit.
-
-Long-term areas of exploration include:
-
-- Advanced project intelligence.
-- More powerful diagnostics.
-- Improved workflow automation.
-- Expanded plugin capabilities.
-- Better project visualization.
-- Richer reporting.
-- More development-environment insights.
-
-These ideas are exploratory and are not promises of specific releases.
-
-## 10. How to Contribute to the Roadmap
-
-Have an idea?
-
-1. Check existing GitHub issues.
-2. Open a discussion in the Ideas category.
-3. Explain the problem your suggestion solves.
-4. Describe the expected benefit.
-5. Share implementation ideas if possible.
-
-Useful links:
-
-- [[GitHub Issues](https://github.com/11kzpk-1906/DevAid/issues)](https://github.com/11kzpk-1906/DevAid/issues)
-- [[GitHub Discussions](https://github.com/11kzpk-1906/DevAid/discussions)](https://github.com/11kzpk-1906/DevAid/discussions)
-- [[Contributing Guide](https://chatgpt.com/c/Development-Guide)](Development-Guide)
-
-## 11. Roadmap Philosophy
-
-DevAid prioritizes:
-
-| Priority | Principle |
-|---|---|
-| 1 | Reliability |
-| 2 | Privacy |
-| 3 | Safety |
-| 4 | Developer experience |
-| 5 | Extensibility |
-| 6 | Cross-platform support |
-| 7 | Community feedback |
-
-We prefer meaningful improvements over unnecessary complexity.
+**Current version:** v0.3.0  
+**License:** MIT  
+**Development approach:** Open source · Local-first · Free core features
 
 ---
 
-**DevAid — Building better developer tools, one release at a time.**
+## 🎯 Project Vision
+
+Our goal is to make DevAid a comprehensive developer toolkit that combines project diagnostics, security analysis, development utilities, and workflow automation in one place.
+
+DevAid will prioritize:
+
+- Privacy and local-first processing.
+- No mandatory paid APIs or subscriptions.
+- Cross-platform compatibility.
+- Reliable diagnostics and actionable reports.
+- Simple experiences for beginners and experienced developers.
+- Community-driven development.
+
+---
+
+## ✅ Completed
+
+### v0.1.0 — Foundation
+- Initial Python CLI.
+- 17-section Doctor diagnostics.
+- Project health analysis.
+- Dependency and configuration checks.
+- Security and documentation checks.
+- Interactive CLI dashboard.
+- Browser-based developer utilities.
+- Initial GitHub Actions automation.
+
+### v0.2.0 — Productivity
+- Project snapshots and comparisons.
+- ZIP backup creation and verification.
+- Safe backup restoration.
+- Update checker.
+- Guided first-run welcome menu.
+- Improved CLI testing.
+
+### v0.3.0 — Security & Reliability
+- Static source-code security checks.
+- Security posture scoring.
+- Sensitive Git-tracked file detection.
+- Dependabot configuration.
+- Cross-platform CLI testing.
+- Automated release packaging.
+- SHA-256 checksum generation and verification.
+- Installation and platform documentation.
+
+---
+
+## 🛠️ In Progress / Next Priorities
+
+### Phase 1 — Quality & Reliability
+**Priority: Critical**
+
+- [ ] Achieve consistently successful CI across Windows, Linux, and macOS.
+- [ ] Improve diagnostic accuracy.
+- [ ] Expand automated test coverage.
+- [ ] Improve error messages and troubleshooting.
+- [ ] Audit CLI commands and documentation.
+- [ ] Improve release workflow reliability.
+
+### Phase 2 — Advanced Diagnostics
+**Priority: High**
+
+- [ ] More comprehensive dependency analysis.
+- [ ] Improved configuration validation.
+- [ ] Better framework and language detection.
+- [ ] Enhanced project health reports.
+- [ ] More actionable security recommendations.
+- [ ] Improved diagnostic customization.
+
+### Phase 3 — Developer Productivity
+**Priority: High**
+
+- [ ] Advanced project comparison.
+- [ ] More backup and restore controls.
+- [ ] Improved Git workflow analysis.
+- [ ] Exportable diagnostic reports.
+- [ ] Enhanced project templates.
+- [ ] Workflow automation utilities.
+
+### Phase 4 — Web Platform Expansion
+**Priority: Medium**
+
+- [ ] Improve the browser-based developer toolkit.
+- [ ] Add more JSON, YAML, and configuration utilities.
+- [ ] Improve the API inspection experience.
+- [ ] Expand README and GitHub workflow analysis.
+- [ ] Improve mobile responsiveness.
+- [ ] Enhance accessibility and usability.
+
+### Phase 5 — Extensibility & Ecosystem
+**Priority: Medium**
+
+- [ ] Expand the analyzer plugin architecture.
+- [ ] Improve third-party analyzer integration.
+- [ ] Create developer documentation for plugins.
+- [ ] Add reusable diagnostic integrations.
+- [ ] Improve contributor tooling.
+
+### Phase 6 — Long-Term Vision
+**Priority: Future**
+
+- [ ] Advanced project intelligence.
+- [ ] More comprehensive security analysis.
+- [ ] Custom diagnostic rule engine.
+- [ ] Extensible automation system.
+- [ ] Unified CLI and web experience.
+- [ ] Additional platform support.
+
+---
+
+## 🔐 Non-Negotiable Principles
+
+Every major feature should follow these principles:
+
+| Principle | Requirement |
+|---|---|
+| Privacy | Local project data stays local by default. |
+| Cost | Core functionality remains free. |
+| Security | Avoid executing untrusted project code during diagnostics. |
+| Reliability | Features must have automated tests. |
+| Compatibility | Support Windows, Linux, and macOS where practical. |
+| Transparency | Clearly communicate limitations and risks. |
+| Accessibility | Keep the toolkit approachable for developers of different skill levels. |
+
+---
+
+## 📦 Release Direction
+
+| Version | Focus | Status |
+|---|---|---|
+| v0.1.0 | Foundation | Completed |
+| v0.2.0 | Productivity | Completed |
+| v0.3.0 | Security & Reliability | Completed |
+| v0.4.0 | Quality & Advanced Diagnostics | Planned |
+| v0.5.0 | Developer Productivity | Planned |
+| v0.6.0 | Web Platform Expansion | Planned |
+| v1.0.0 | Stable, polished ecosystem | Long-term goal |
+
+*Version targets are planning milestones, not guaranteed release dates.*
+
+---
+
+## 🤝 Community Contributions
+
+Contributions are welcome!
+
+You can help by:
+
+- Reporting bugs.
+- Suggesting features.
+- Improving documentation.
+- Adding tests.
+- Developing analyzers.
+- Improving cross-platform compatibility.
+
+Before contributing, review the project's contribution guidelines.
+
+**Useful links:**
+- [[Repository](https://github.com/11kzpk-1906/DevAid)](https://github.com/11kzpk-1906/DevAid)
+- [[Issues](https://github.com/11kzpk-1906/DevAid/issues)](https://github.com/11kzpk-1906/DevAid/issues)
+- [[Discussions](https://github.com/11kzpk-1906/DevAid/discussions)](https://github.com/11kzpk-1906/DevAid/discussions)
+- [[Releases](https://github.com/11kzpk-1906/DevAid/releases)](https://github.com/11kzpk-1906/DevAid/releases)
+- [[Contributing Guide](https://github.com/11kzpk-1906/DevAid/blob/main/CONTRIBUTING.md)](https://github.com/11kzpk-1906/DevAid/blob/main/CONTRIBUTING.md)
+
+---
+
+## 🌟 Our Goal
+
+DevAid is not intended to be just another collection of developer scripts.
+
+We want to build a reliable, extensible, privacy-first development companion that developers can depend on every day.
+
+**Built for developers. Improved by the community.**
