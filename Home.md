@@ -39,7 +39,7 @@ DevAid is built around four principles:
 
 ## 📦 Current Release
 
-**Version:** v0.2.0
+**Version:** v0.3.0
 
 **Platforms:** Windows x64, Linux x64 and macOS ARM64.
 
